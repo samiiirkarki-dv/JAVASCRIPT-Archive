@@ -1,0 +1,17 @@
+#h1 {
+    color: blueviolet;
+}
+
+#lb {
+    color: red;
+}
+
+#h3 {
+    color: chartreuse;
+}
+
+#btn:active {
+color: wheat;
+background-color: black;
+font-size: 1rem;
+}

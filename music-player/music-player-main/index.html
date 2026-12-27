@@ -1,0 +1,107 @@
+<!-- Added by Aaska -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aapify Music Player</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<!-- Added by Prashant -->
+
+<body>  
+    <div class="auth-check" id="auth-check">
+        <p>Please login to access the music player</p>
+        <a href="login.html" class="login-redirect-btn">Go to Login</a>
+    </div>
+    <!-- Added by Aishmita -->
+    <div class="container" id="main-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <i class="fas fa-music"></i>
+                <h1>Aapify</h1>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li class="active"><i class="fas fa-home"></i> Home</li>
+                    <li><i class="fas fa-search"></i> Search</li>
+                    <li><i class="fas fa-heart"></i> Favorites</li>
+                    <li><i class="fas fa-list"></i> Playlists</li>
+                </ul>
+            </nav>
+
+            <div class="favorites-section">
+                <h2>Favorites</h2>
+                <ul id="favorites-list">
+                    <!-- Favorite songs will be dynamically added here -->
+                </ul>
+            </div>
+        </aside>
+        <!-- Added by Aaska -->
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="top-bar">
+                <div class="user-controls">
+                    <button id="logout-btn" class="logout-btn">
+                        <i class="fas fa-sign-out-alt"></i> Logout
+                    </button>
+                </div>
+            </header>
+
+            <!-- Added by Aaska -->
+            <div class="now-playing">
+                <div class="song-info">
+                    <div class="current-poster-container">
+                        <img id="poster" src="posters/ocean.jpg" alt="Album Art">
+                    </div>
+                    <h2 id="song-title">Select a Song</h2>
+                    <p id="song-artist">Artist</p>
+                </div>
+
+                <!-- Added by Prashant -->
+                <div class="player-controls">
+                    <div class="progress-container">
+                        <span id="current-time">0:00</span>
+                        <div class="progress-bar">
+                            <div class="progress" id="progress"></div>
+                        </div>
+                        <span id="duration">0:00</span>
+                    </div>
+                    
+                    <div class="control-buttons">
+                        <button id="prev"><i class="fas fa-step-backward"></i></button>
+                        <button id="play"><i class="fas fa-play"></i></button>
+                        <button id="next"><i class="fas fa-step-forward"></i></button>
+                        <button id="favorite" class="favorite-btn"><i class="far fa-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+            <!-- Added by Aaska -->
+            <div class="lyrics-container">
+                <h3>Lyrics</h3>
+                <div id="lyrics" class="lyrics">
+                    <!-- Lyrics will be displayed here -->
+                    <p class="no-lyrics">Select a song to view lyrics</p>
+                </div>
+            </div>
+        </main>
+
+       <!-- Added by Aishmita  -->
+        <!-- Playlist Section -->
+        <section class="playlist">
+            <h2>Songs</h2>
+            <ul id="playlist" class="playlist-items">
+                <!-- Songs will be dynamically loaded here -->
+            </ul>
+        </section>
+    </div>
+    
+    <!-- Added by Prashant -->
+    <audio id="audio-player"></audio>
+    <script src="script.js"></script>
+</body>
+
+</html>

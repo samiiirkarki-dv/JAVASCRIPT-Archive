@@ -1,0 +1,20 @@
+[{
+    "name" : "curry",
+    "age" : 36,
+    "isEmployed" : true
+},
+{
+    "name" : "lebron",
+    "age" : 41,
+    "isEmployed" : false
+},
+{
+    "name" : "luka",
+    "age" : 28,
+    "isEmployed" : true
+},
+{
+    "name" : "paul",
+    "age" : 34,
+    "isEmployed" : true
+}]
